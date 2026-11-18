@@ -1,0 +1,195 @@
+{
+  "research": {
+    "dump_symbols": false,
+    "log_type_histogram": false,
+    "log_cargo_traffic": false,
+    "log_network": false,
+    "online_guard_test_namecodes": [],
+    "watch_types": [],
+    "log_signatures_of": []
+  },
+  "patches": [],
+  "new_weapons": [
+    {
+      "key": "ds2wm.vx77",
+      "dry_run": false,
+      "source_weapon": "AssaultRifleG1Lv1_Normal",
+      "new_weapon_id": "AssaultRifleG2Lv3_Multi",
+      "new_ammo_id": "SniperRifleBulletG2Lv2_Normal",
+      "list_item_id": 5977,
+      "name": "B.A.U Gun",
+      "description": "Bau Bau?\nBAU! BAU!",
+      "ammo": {
+        "ProjectileId": "AssaultRifleBulletG1Lv1_Rubber",
+        "BulletLineType": "Rubber",
+        "BulletLineTypeForNPC": "NpcRubber",
+        "ChargedBulletLineType": "Rubber",
+        "ChargedBulletLineTypeForNPC": "NpcRubber",
+        "RicochetType": "Rubber",
+        "ChargedRicochetType": "Rubber",
+        "UIBulletIconColor": "_#BulletColorType_0001",
+        "MagazineCapacity": 45,
+        "FiringRPM": 900.0,
+        "FiringIntervalTime": 0.0667,
+        "FullAutoFiringRPM": 900.0,
+        "FullAutoFiringIntervalTime": 0.0667,
+        "FullAutoFiringBeginRPM": 900.0,
+        "FullAutoFiringBeginIntervalTime": 0.0667,
+        "Speed": 320.0,
+        "SpeedMax": 320.0
+      },
+      "icon": {
+        "name": "ut_ui_icon_wep_bau0",
+        "template": "ut_ui_icon_wep_asr2",
+        "file": "bau_gun_icon.dtex"
+      },
+      "sound": {
+        "fire": {
+          "bank": "baugun_fire.bnk",
+          "event": "ds2wm_baugun_fire",
+          "replace_events": [
+            4054399717
+          ],
+          "mute_events": [
+            3173432465
+          ]
+        }
+      },
+      "baggage": {
+        "Weight": 2.4,
+        "DurabilityOfContents": 6000,
+        "InitialDurabilityOfContents": 6000
+      },
+      "catalogue": {
+        "SortIndex": 60119,
+        "Usage": "All"
+      },
+      "look": {
+        "apv": {
+          "template": "d1411a91-35ea-984e-91c1-83440eb3000d",
+          "borrow_replacements_from": [
+            "74e947b8-96c5-c14d-82a4-c1449610137d",
+            "1ef37cf1-05b7-ec11-82b1-b4969154097c"
+          ],
+          "borrow_parts_from": [
+            {
+              "apv": "506ecdc8-07df-ea4b-958f-f668ad09ed4b",
+              "match_parts": [
+                40320303
+              ],
+              "only_if_texture": "baugun_grl1_clr.dtex"
+            },
+            {
+              "apv": "506ecdc8-07df-ea4b-958f-f668ad09ed4b",
+              "match_parts": [
+                461711608
+              ],
+              "target_parts": [
+                461711608,
+                32333755
+              ],
+              "only_if_texture": "baugun_optn_clr.dtex"
+            },
+            {
+              "apv": "506ecdc8-07df-ea4b-958f-f668ad09ed4b",
+              "match_parts": [
+                1402232752
+              ],
+              "only_if_texture": "baugun_lmag_clr.dtex"
+            },
+            {
+              "apv": "506ecdc8-07df-ea4b-958f-f668ad09ed4b",
+              "match_parts": [
+                1761388450
+              ],
+              "only_if_texture": "baugun_fslt_clr.dtex"
+            },
+            {
+              "apv": "74e947b8-96c5-c14d-82a4-c1449610137d",
+              "match_parts": [
+                1872310964
+              ],
+              "target_parts": [
+                1266477559,
+                1150148853,
+                1116759067
+              ],
+              "only_if_texture": "baugun_main_clr.dtex"
+            },
+            {
+              "apv": "74e947b8-96c5-c14d-82a4-c1449610137d",
+              "match_parts": [
+                278945615
+              ],
+              "target_parts": [
+                433059277
+              ],
+              "only_if_texture": "baugun_bgen_clr.dtex"
+            }
+          ],
+          "extra_texture_sets": [
+            {
+              "texture_set": "0a63b524-6d48-ec11-a971-b4969154097e",
+              "parts": [
+                2082481155
+              ],
+              "only_if_texture": "baugun_hook_clr.dtex"
+            },
+            {
+              "texture_set": "24bc3644-6d48-ec11-8567-b4969154097e",
+              "parts": [
+                1544494953,
+                1498945919,
+                1760299115
+              ],
+              "only_if_texture": "baugun_sight_clr.dtex"
+            }
+          ],
+          "visible_parts": [
+            461711608,
+            1760299115
+          ],
+          "invisible_parts": [
+            1498945919,
+            1544494953
+          ]
+        },
+        "controls": [],
+        "textures": [
+          {
+            "file": "baugun_main_clr.dtex",
+            "replace_texture_uuid": "4f6521d2-98a1-0730-bb96-68346130d388"
+          },
+          {
+            "file": "baugun_bgen_clr.dtex",
+            "replace_texture_uuid": "77deab7c-0e0c-9d32-8e38-edc970550305"
+          },
+          {
+            "file": "baugun_grl1_clr.dtex",
+            "replace_texture_uuid": "7646f2ed-7116-e231-9bde-fdc9ca185578"
+          },
+          {
+            "file": "baugun_optn_clr.dtex",
+            "replace_texture_uuid": "55ed5ea3-a42d-de35-a4ba-c3a17cc199c1"
+          },
+          {
+            "file": "baugun_lmag_clr.dtex",
+            "replace_texture_uuid": "cdae6387-2e8c-6137-80fa-3b7ff94b7a31"
+          },
+          {
+            "file": "baugun_hook_clr.dtex",
+            "replace_texture_uuid": "3b26d770-308d-ff3a-af2a-781e3da5bcde"
+          },
+          {
+            "file": "baugun_sight_clr.dtex",
+            "replace_texture_uuid": "74cecfe2-974a-be38-b19f-11652a5a830f"
+          },
+          {
+            "file": "baugun_fslt_clr.dtex",
+            "replace_texture_uuid": "1d82bba0-eb8b-b33d-acd2-1cdf5148ad59"
+          }
+        ]
+      }
+    }
+  ]
+}

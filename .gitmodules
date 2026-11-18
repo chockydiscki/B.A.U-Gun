@@ -1,0 +1,3 @@
+[submodule "third_party/death-stranding-2-localizer"]
+	path = third_party/death-stranding-2-localizer
+	url = https://github.com/ShadelessFox/death-stranding-2-localizer.git

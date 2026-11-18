@@ -1,0 +1,3 @@
+*.bat text eol=crlf
+*.dtex binary
+*.bnk binary
