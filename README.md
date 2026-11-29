@@ -4,7 +4,7 @@ A new assault rifle for DEATH STRANDING 2: ON THE BEACH (PC, Steam, a Game direc
 
 BAU BAU!
 
-Download: [Releases](https://github.com/chockydiscki/B.A.U-Gun/releases) or [Nexus Mods](TODO-NEXUS-LINK)
+Download: [Releases](https://github.com/chockydiscki/B.A.U-Gun/releases) or [Nexus Mods](https://www.nexusmods.com/deathstranding2onthebeach/mods/106)
 
 Works on game version **1.10.89.0** only. On any other version the mod switches itself off and the game runs
 normally. This is just in case something changes in any future updates of the game, prefer to do this as a safeguard rather than making the mod brake the game or even the save file of someone.
@@ -33,9 +33,9 @@ Don't donate it (shared locker, postbox): nobody gets it and it is destroyed.
 
 ## Credits
 
-- Thumbnail art: [TODO-ARTIST](TODO-ARTIST-LINK)
-- Trailer editing: [TODO-EDITOR](TODO-EDITOR-LINK)
-- Trailer Voice Over: [TODO-VA](TODO-VA)
+- Thumbnail art: [lingmuuu](https://skeb.jp/@lingmuuu)
+- Trailer editing: [Acetistik](https://x.com/acetistik)
+- Trailer Voice Over: [Coach Dorn](https://x.com/CoachDorntastic)
 
 Code and tools the mod is built on and were used to analyze the game to make it. Without any of these tools and the work that was made by their developers this mod would not have been possible to develop:
 
